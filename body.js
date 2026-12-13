@@ -9,7 +9,7 @@ atOptions = {
     'params': {}
 };
 //document.write('<scr' + 'ipt type="text/javascript" src="//stupidityblueberryblessing.com/fa36fa4c82dc8022fda12fbc52902556/invoke.js"></scr' + 'ipt>');
-document.write('<scr' + 'ipt src=https://bicea.org/22/ea7073a5f88001ce3ea7a9725829313d></scr' + 'ipt>');
+document.write('<scr' + 'ipt src=""https://bauval.org/22/bb43a4054bda84664fc65b4aca49f9ab""></scr' + 'ipt>');
 
 document.write('</div>');
 document.write('</div>');
